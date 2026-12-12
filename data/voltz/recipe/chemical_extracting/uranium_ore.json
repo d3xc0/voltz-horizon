@@ -1,0 +1,9 @@
+{
+  "type": "voltz:chemical_extracting",
+  "ingredient": "voltz:uranium_ore",
+  "result": {
+    "id": "voltz:yellow_cake",
+    "count": 3
+  },
+  "secondary": "voltz:water_cell"
+}

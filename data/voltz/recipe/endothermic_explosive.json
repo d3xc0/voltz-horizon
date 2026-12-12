@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "AXA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:ice",
+    "X": "voltz:condensed_explosive"
+  },
+  "result": {
+    "id": "voltz:endothermic_explosive",
+    "count": 1
+  }
+}

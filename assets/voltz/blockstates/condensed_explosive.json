@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "voltz:block/condensed_explosive"
+    },
+    "facing=north,lit=true": {
+      "model": "voltz:block/condensed_explosive_armed"
+    },
+    "facing=east,lit=false": {
+      "model": "voltz:block/condensed_explosive"
+    },
+    "facing=east,lit=true": {
+      "model": "voltz:block/condensed_explosive_armed"
+    },
+    "facing=south,lit=false": {
+      "model": "voltz:block/condensed_explosive"
+    },
+    "facing=south,lit=true": {
+      "model": "voltz:block/condensed_explosive_armed"
+    },
+    "facing=west,lit=false": {
+      "model": "voltz:block/condensed_explosive"
+    },
+    "facing=west,lit=true": {
+      "model": "voltz:block/condensed_explosive_armed"
+    }
+  }
+}

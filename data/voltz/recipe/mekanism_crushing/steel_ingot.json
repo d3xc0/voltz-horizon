@@ -1,0 +1,8 @@
+{
+  "type": "voltz:mekanism_crushing",
+  "ingredient": "voltz:steel_ingot",
+  "result": {
+    "id": "voltz:steel_dust",
+    "count": 1
+  }
+}

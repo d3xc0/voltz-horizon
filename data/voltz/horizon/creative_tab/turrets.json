@@ -1,0 +1,10 @@
+{
+  "title": "itemGroup.voltz.turrets",
+  "icon": "voltz:laser_turret",
+  "items": [
+    "voltz:machine_gun_turret",
+    "voltz:incendiary_turret",
+    "voltz:laser_turret",
+    "voltz:rocket_turret"
+  ]
+}

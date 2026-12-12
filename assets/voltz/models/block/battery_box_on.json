@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/battery_box_top",
+    "bottom": "voltz:block/battery_box_bottom",
+    "side": "voltz:block/battery_box_side",
+    "front": "voltz:block/battery_box_front_on"
+  }
+}

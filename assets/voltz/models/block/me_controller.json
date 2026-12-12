@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/me_controller_top",
+    "bottom": "voltz:block/me_controller_bottom",
+    "side": "voltz:block/me_controller_side",
+    "front": "voltz:block/me_controller_front"
+  }
+}

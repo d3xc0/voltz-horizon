@@ -1,0 +1,8 @@
+{
+  "type": "voltz:sag_milling",
+  "ingredient": "minecraft:gravel",
+  "result": {
+    "id": "minecraft:flint",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/alloy_smelter_top",
+    "bottom": "voltz:block/alloy_smelter_bottom",
+    "side": "voltz:block/alloy_smelter_side",
+    "front": "voltz:block/alloy_smelter_front_on"
+  }
+}

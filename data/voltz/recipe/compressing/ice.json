@@ -1,0 +1,8 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "minecraft:ice",
+  "result": {
+    "id": "minecraft:packed_ice",
+    "count": 1
+  }
+}

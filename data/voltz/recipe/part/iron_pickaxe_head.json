@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    " P "
+  ],
+  "key": {
+    "X": "minecraft:iron_ingot",
+    "P": "voltz:blank_pattern"
+  },
+  "result": {
+    "id": "voltz:iron_pickaxe_head",
+    "count": 1
+  }
+}

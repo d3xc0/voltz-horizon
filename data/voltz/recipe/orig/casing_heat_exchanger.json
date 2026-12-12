@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "CXC",
+    "CCC"
+  ],
+  "key": {
+    "C": "voltz:copper_plate",
+    "X": "voltz:heat_exchanger"
+  },
+  "result": {
+    "id": "voltz:casing_heat_exchanger",
+    "count": 1
+  }
+}

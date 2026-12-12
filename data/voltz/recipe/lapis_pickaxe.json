@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "X": "minecraft:lapis_lazuli",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "voltz:lapis_pickaxe",
+    "count": 1
+  }
+}

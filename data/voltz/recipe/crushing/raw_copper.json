@@ -1,0 +1,8 @@
+{
+  "type": "voltz:crushing",
+  "ingredient": "minecraft:raw_copper",
+  "result": {
+    "id": "voltz:copper_dust",
+    "count": 1
+  }
+}

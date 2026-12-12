@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/sag_mill_top",
+    "bottom": "voltz:block/sag_mill_bottom",
+    "side": "voltz:block/sag_mill_side",
+    "front": "voltz:block/sag_mill_front"
+  }
+}

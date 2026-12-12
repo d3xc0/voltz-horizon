@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/solar_panel_top",
+    "bottom": "voltz:block/solar_panel_bottom",
+    "side": "voltz:block/solar_panel_side",
+    "front": "voltz:block/solar_panel_front"
+  }
+}

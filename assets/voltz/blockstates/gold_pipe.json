@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "voltz:block/gold_pipe"
+    },
+    "axis=x": {
+      "model": "voltz:block/gold_pipe",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "voltz:block/gold_pipe",
+      "x": 90
+    }
+  }
+}

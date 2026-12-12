@@ -1,0 +1,9 @@
+{
+  "type": "voltz:osmium_compressing",
+  "ingredient": "voltz:refined_obsidian_dust",
+  "result": {
+    "id": "voltz:refined_obsidian_ingot",
+    "count": 1
+  },
+  "secondary": "voltz:osmium_ingot"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "voltz:electric_smelting",
+  "ingredient": "voltz:iron_dust",
+  "result": {
+    "id": "minecraft:iron_ingot"
+  }
+}

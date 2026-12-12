@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/vibrant_capacitor_bank_top",
+    "bottom": "voltz:block/vibrant_capacitor_bank_bottom",
+    "side": "voltz:block/vibrant_capacitor_bank_side",
+    "front": "voltz:block/vibrant_capacitor_bank_front"
+  }
+}

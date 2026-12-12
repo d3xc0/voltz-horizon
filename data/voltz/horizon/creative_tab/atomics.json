@@ -1,0 +1,18 @@
+{
+  "title": "itemGroup.voltz.atomics",
+  "icon": "voltz:fission_reactor",
+  "items": [
+    "voltz:chemical_extractor",
+    "voltz:centrifuge",
+    "voltz:fission_reactor",
+    "voltz:uranium_ore",
+    "voltz:deepslate_uranium_ore",
+    "voltz:yellow_cake",
+    "voltz:uranium_238",
+    "voltz:uranium_235",
+    "voltz:empty_cell",
+    "voltz:water_cell",
+    "voltz:fissile_fuel_cell",
+    "voltz:toxic_waste"
+  ]
+}

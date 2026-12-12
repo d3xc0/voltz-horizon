@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:netherite_axe",
+  "components": {
+    "minecraft:max_damage": 2200,
+    "minecraft:repairable": {
+      "items": "voltz:manyullyn_ingot"
+    }
+  }
+}

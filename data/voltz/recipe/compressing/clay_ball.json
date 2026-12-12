@@ -1,0 +1,8 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "minecraft:clay_ball",
+  "result": {
+    "id": "minecraft:clay",
+    "count": 1
+  }
+}

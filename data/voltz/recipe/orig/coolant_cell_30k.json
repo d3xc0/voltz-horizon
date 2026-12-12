@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "CCC",
+    "PPP"
+  ],
+  "key": {
+    "P": "voltz:iron_plate",
+    "C": "voltz:coolant_cell_10k"
+  },
+  "result": {
+    "id": "voltz:coolant_cell_30k",
+    "count": 1
+  }
+}

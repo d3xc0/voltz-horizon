@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GBG",
+    "GBG",
+    "IXI"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "B": "minecraft:bucket",
+    "I": "minecraft:iron_ingot",
+    "X": "voltz:coal_generator"
+  },
+  "result": {
+    "id": "voltz:geothermal_generator",
+    "count": 1
+  }
+}

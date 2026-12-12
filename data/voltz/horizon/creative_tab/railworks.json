@@ -1,0 +1,10 @@
+{
+  "title": "itemGroup.voltz.railworks",
+  "icon": "voltz:coke_oven",
+  "items": [
+    "voltz:coke_oven",
+    "voltz:blast_furnace",
+    "voltz:coal_coke",
+    "voltz:rolling_machine"
+  ]
+}

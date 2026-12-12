@@ -1,0 +1,7 @@
+{
+  "type": "voltz:electric_smelting",
+  "ingredient": "voltz:steel_dust",
+  "result": {
+    "id": "voltz:steel_ingot"
+  }
+}

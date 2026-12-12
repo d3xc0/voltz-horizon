@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/soul_binder_top",
+    "bottom": "voltz:block/soul_binder_bottom",
+    "side": "voltz:block/soul_binder_side",
+    "front": "voltz:block/soul_binder_front"
+  }
+}

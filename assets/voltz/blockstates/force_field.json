@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "voltz:block/force_field"
+    }
+  }
+}

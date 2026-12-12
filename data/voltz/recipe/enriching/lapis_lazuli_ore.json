@@ -1,0 +1,8 @@
+{
+  "type": "voltz:enriching",
+  "ingredient": "minecraft:lapis_lazuli_ore",
+  "result": {
+    "id": "minecraft:lapis_lazuli",
+    "count": 12
+  }
+}

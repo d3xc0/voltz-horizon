@@ -1,0 +1,8 @@
+{
+  "type": "voltz:sag_milling",
+  "ingredient": "minecraft:nether_quartz_ore",
+  "result": {
+    "id": "minecraft:quartz",
+    "count": 3
+  }
+}

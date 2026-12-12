@@ -1,0 +1,9 @@
+{
+  "type": "voltz:alloy_smelting",
+  "ingredient": "voltz:energetic_alloy_ingot",
+  "secondary": "minecraft:ender_pearl",
+  "result": {
+    "id": "voltz:vibrant_alloy_ingot",
+    "count": 1
+  }
+}

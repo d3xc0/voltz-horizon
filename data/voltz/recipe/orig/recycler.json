@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "RXR",
+    "ICI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "voltz:basic_control_circuit",
+    "R": "minecraft:redstone",
+    "X": "voltz:compressor"
+  },
+  "result": {
+    "id": "voltz:recycler",
+    "count": 1
+  }
+}

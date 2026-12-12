@@ -1,0 +1,7 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "minecraft:iron_ingot",
+  "result": {
+    "id": "voltz:iron_plate"
+  }
+}

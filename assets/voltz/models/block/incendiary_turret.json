@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/incendiary_turret_top",
+    "bottom": "voltz:block/incendiary_turret_bottom",
+    "side": "voltz:block/incendiary_turret_side",
+    "front": "voltz:block/incendiary_turret_front"
+  }
+}

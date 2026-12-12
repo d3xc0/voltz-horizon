@@ -1,0 +1,7 @@
+{
+  "type": "voltz:recycling",
+  "ingredient": "minecraft:stick",
+  "result": {
+    "id": "voltz:scrap"
+  }
+}

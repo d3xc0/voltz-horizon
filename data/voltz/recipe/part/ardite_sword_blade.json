@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "X",
+    "P"
+  ],
+  "key": {
+    "X": "voltz:ardite_ingot",
+    "P": "voltz:blank_pattern"
+  },
+  "result": {
+    "id": "voltz:ardite_sword_blade",
+    "count": 1
+  }
+}

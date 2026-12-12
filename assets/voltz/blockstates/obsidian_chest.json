@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "facing=north,open=false": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=north,open=true": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=east,open=false": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=east,open=true": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=south,open=false": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=south,open=true": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=west,open=false": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=west,open=true": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=up,open=false": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=up,open=true": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=down,open=false": {
+      "model": "voltz:block/obsidian_chest"
+    },
+    "facing=down,open=true": {
+      "model": "voltz:block/obsidian_chest"
+    }
+  }
+}

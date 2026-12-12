@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/geothermal_generator_top",
+    "bottom": "voltz:block/geothermal_generator_bottom",
+    "side": "voltz:block/geothermal_generator_side",
+    "front": "voltz:block/geothermal_generator_front"
+  }
+}

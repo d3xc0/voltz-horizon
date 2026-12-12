@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "AXA",
+    "SSS"
+  ],
+  "key": {
+    "S": "voltz:soularium_ingot",
+    "A": "minecraft:iron_axe",
+    "X": "voltz:machine_chassis"
+  },
+  "result": {
+    "id": "voltz:slice_and_splice",
+    "count": 1
+  }
+}

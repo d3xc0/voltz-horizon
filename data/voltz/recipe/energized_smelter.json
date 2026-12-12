@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RCR",
+    "OXO",
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "voltz:basic_control_circuit",
+    "O": "voltz:osmium_ingot",
+    "X": "voltz:electric_furnace"
+  },
+  "result": {
+    "id": "voltz:energized_smelter",
+    "count": 1
+  }
+}

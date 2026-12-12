@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "voltz:block/copper_wire"
+    },
+    "axis=x": {
+      "model": "voltz:block/copper_wire",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "voltz:block/copper_wire",
+      "x": 90
+    }
+  }
+}

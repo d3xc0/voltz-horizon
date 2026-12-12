@@ -1,0 +1,8 @@
+{
+  "type": "voltz:extracting",
+  "ingredient": "minecraft:gravel",
+  "result": {
+    "id": "minecraft:flint",
+    "count": 1
+  }
+}

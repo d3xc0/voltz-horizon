@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "voltz:alloy_smelter"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "voltz:blocks/alloy_smelter"
+}

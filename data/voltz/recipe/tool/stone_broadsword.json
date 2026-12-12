@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "voltz:stone_sword_blade",
+    "voltz:binding",
+    "voltz:tool_rod"
+  ],
+  "result": {
+    "id": "voltz:stone_broadsword"
+  }
+}

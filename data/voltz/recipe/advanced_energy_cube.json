@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "AXA",
+    " A "
+  ],
+  "key": {
+    "A": "voltz:enriched_alloy",
+    "X": "voltz:basic_energy_cube"
+  },
+  "result": {
+    "id": "voltz:advanced_energy_cube",
+    "count": 1
+  }
+}

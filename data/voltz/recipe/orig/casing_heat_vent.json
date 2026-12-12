@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CVC"
+  ],
+  "key": {
+    "C": "voltz:copper_plate",
+    "V": "voltz:advanced_heat_vent"
+  },
+  "result": {
+    "id": "voltz:casing_heat_vent",
+    "count": 1
+  }
+}

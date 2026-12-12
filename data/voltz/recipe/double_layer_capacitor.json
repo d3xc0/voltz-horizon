@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "CXC",
+    " E "
+  ],
+  "key": {
+    "E": "voltz:energetic_alloy_ingot",
+    "C": "voltz:basic_capacitor",
+    "X": "minecraft:coal"
+  },
+  "result": {
+    "id": "voltz:double_layer_capacitor",
+    "count": 1
+  }
+}

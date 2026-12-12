@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "BXB",
+    " B "
+  ],
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "X": "voltz:condensed_explosive"
+  },
+  "result": {
+    "id": "voltz:incendiary_explosive",
+    "count": 1
+  }
+}

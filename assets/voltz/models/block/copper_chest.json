@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "voltz:block/copper_chest_top",
+    "bottom": "voltz:block/copper_chest_top",
+    "side": "voltz:block/copper_chest_side"
+  }
+}

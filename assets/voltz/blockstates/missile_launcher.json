@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "facing=north,open=false": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=north,open=true": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=east,open=false": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=east,open=true": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=south,open=false": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=south,open=true": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=west,open=false": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=west,open=true": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=up,open=false": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=up,open=true": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=down,open=false": {
+      "model": "voltz:block/missile_launcher"
+    },
+    "facing=down,open=true": {
+      "model": "voltz:block/missile_launcher"
+    }
+  }
+}

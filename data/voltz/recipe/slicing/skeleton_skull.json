@@ -1,0 +1,9 @@
+{
+  "type": "voltz:slicing",
+  "ingredient": "minecraft:skeleton_skull",
+  "result": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+  },
+  "secondary": "voltz:soularium_ingot"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "itemGroup.voltz.ironchest",
+  "icon": "voltz:diamond_chest",
+  "items": [
+    "voltz:copper_chest",
+    "voltz:iron_chest",
+    "voltz:gold_chest",
+    "voltz:diamond_chest",
+    "voltz:crystal_chest",
+    "voltz:obsidian_chest"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "itemGroup.voltz.force_fields",
+  "icon": "voltz:force_field_projector",
+  "items": [
+    "voltz:force_field_projector",
+    "voltz:cube_module",
+    "voltz:sphere_module",
+    "voltz:wall_module",
+    "voltz:tube_module",
+    "voltz:scale_module"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "voltz:infusing",
+  "ingredient": "voltz:reinforced_alloy",
+  "result": {
+    "id": "voltz:atomic_alloy",
+    "count": 1
+  },
+  "secondary": "voltz:obsidian_dust"
+}

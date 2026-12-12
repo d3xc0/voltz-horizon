@@ -1,0 +1,7 @@
+{
+  "type": "voltz:recycling",
+  "ingredient": "minecraft:netherrack",
+  "result": {
+    "id": "voltz:scrap"
+  }
+}

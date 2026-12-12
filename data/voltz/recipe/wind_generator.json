@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " O ",
+    "OXO",
+    " I "
+  ],
+  "key": {
+    "O": "voltz:osmium_ingot",
+    "X": "voltz:enriched_alloy",
+    "I": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "voltz:wind_generator",
+    "count": 1
+  }
+}

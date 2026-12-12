@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "CPC",
+    "CCC"
+  ],
+  "key": {
+    "C": "voltz:copper_plate",
+    "P": "voltz:reactor_plating"
+  },
+  "result": {
+    "id": "voltz:heat_plating",
+    "count": 1
+  }
+}

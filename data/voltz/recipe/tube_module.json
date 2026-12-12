@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SXS",
+    "SSS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "X": "minecraft:hopper"
+  },
+  "result": {
+    "id": "voltz:tube_module",
+    "count": 1
+  }
+}

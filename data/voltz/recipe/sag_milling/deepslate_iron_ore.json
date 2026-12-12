@@ -1,0 +1,8 @@
+{
+  "type": "voltz:sag_milling",
+  "ingredient": "minecraft:deepslate_iron_ore",
+  "result": {
+    "id": "voltz:iron_dust",
+    "count": 2
+  }
+}

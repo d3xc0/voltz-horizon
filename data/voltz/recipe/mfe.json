@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WBW",
+    "BIB",
+    "WBW"
+  ],
+  "key": {
+    "W": "voltz:copper_wire",
+    "B": "voltz:battery_box",
+    "I": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "voltz:mfe",
+    "count": 1
+  }
+}

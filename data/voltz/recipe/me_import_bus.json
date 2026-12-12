@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "QHQ",
+    "ICI"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "H": "minecraft:hopper",
+    "I": "minecraft:iron_ingot",
+    "C": "voltz:basic_control_circuit"
+  },
+  "result": {
+    "id": "voltz:me_import_bus",
+    "count": 1
+  }
+}

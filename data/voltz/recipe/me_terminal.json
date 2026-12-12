@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "QCQ",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "Q": "minecraft:quartz",
+    "C": "voltz:basic_control_circuit",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "voltz:me_terminal",
+    "count": 1
+  }
+}

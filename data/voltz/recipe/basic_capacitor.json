@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " N ",
+    "NRN",
+    "G G"
+  ],
+  "key": {
+    "N": "minecraft:gold_nugget",
+    "R": "minecraft:redstone",
+    "G": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "voltz:basic_capacitor",
+    "count": 1
+  }
+}

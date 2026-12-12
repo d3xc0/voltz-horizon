@@ -1,0 +1,8 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "minecraft:coal",
+  "result": {
+    "id": "minecraft:coal_block",
+    "count": 1
+  }
+}

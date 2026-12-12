@@ -1,0 +1,7 @@
+{
+  "type": "voltz:recycling",
+  "ingredient": "minecraft:dirt",
+  "result": {
+    "id": "voltz:scrap"
+  }
+}

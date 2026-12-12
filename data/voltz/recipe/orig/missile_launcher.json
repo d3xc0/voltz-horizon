@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    "ICI",
+    "SSS"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "voltz:advanced_control_circuit",
+    "S": "voltz:steel_ingot"
+  },
+  "result": {
+    "id": "voltz:missile_launcher",
+    "count": 1
+  }
+}

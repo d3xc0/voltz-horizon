@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "IRI",
+    "IFI"
+  ],
+  "key": {
+    "X": "voltz:incendiary_explosive",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "F": "minecraft:fire_charge"
+  },
+  "result": {
+    "id": "voltz:incendiary_missile",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "voltz:block/chemical_explosive_top",
+    "bottom": "voltz:block/chemical_explosive_top",
+    "side": "voltz:block/chemical_explosive"
+  }
+}

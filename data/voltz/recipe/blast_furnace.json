@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NBN",
+    "BMB",
+    "NBN"
+  ],
+  "key": {
+    "N": "minecraft:nether_bricks",
+    "B": "minecraft:blaze_powder",
+    "M": "minecraft:magma_block"
+  },
+  "result": {
+    "id": "voltz:blast_furnace",
+    "count": 1
+  }
+}

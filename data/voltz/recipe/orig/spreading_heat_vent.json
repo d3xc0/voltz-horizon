@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "BVB",
+    " B "
+  ],
+  "key": {
+    "B": "minecraft:iron_bars",
+    "V": "voltz:heat_vent"
+  },
+  "result": {
+    "id": "voltz:spreading_heat_vent",
+    "count": 1
+  }
+}

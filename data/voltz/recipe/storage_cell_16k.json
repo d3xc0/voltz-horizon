@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CRC",
+    "RXR",
+    "CRC"
+  ],
+  "key": {
+    "C": "voltz:storage_cell_4k",
+    "R": "minecraft:redstone",
+    "X": "minecraft:diamond"
+  },
+  "result": {
+    "id": "voltz:storage_cell_16k",
+    "count": 1
+  }
+}

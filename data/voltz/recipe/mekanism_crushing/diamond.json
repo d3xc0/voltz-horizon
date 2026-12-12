@@ -1,0 +1,8 @@
+{
+  "type": "voltz:mekanism_crushing",
+  "ingredient": "minecraft:diamond",
+  "result": {
+    "id": "voltz:diamond_dust",
+    "count": 1
+  }
+}

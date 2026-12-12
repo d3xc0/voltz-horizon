@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SXS",
+    "SSS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "X": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "voltz:cube_module",
+    "count": 1
+  }
+}

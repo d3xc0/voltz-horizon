@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "XCX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:gold_ingot",
+    "C": "voltz:iron_chest"
+  },
+  "result": {
+    "id": "voltz:gold_chest",
+    "count": 1
+  }
+}

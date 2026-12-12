@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "PCP",
+    " R "
+  ],
+  "key": {
+    "R": "voltz:dual_uranium_fuel_rod",
+    "P": "voltz:iron_plate",
+    "C": "voltz:copper_plate"
+  },
+  "result": {
+    "id": "voltz:quad_uranium_fuel_rod",
+    "count": 1
+  }
+}

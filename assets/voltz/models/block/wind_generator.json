@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/wind_generator_top",
+    "bottom": "voltz:block/wind_generator_bottom",
+    "side": "voltz:block/wind_generator_side",
+    "front": "voltz:block/wind_generator_front"
+  }
+}

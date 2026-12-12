@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "RXR",
+    "ICI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "voltz:basic_control_circuit",
+    "R": "minecraft:redstone",
+    "X": "minecraft:anvil"
+  },
+  "result": {
+    "id": "voltz:metal_former",
+    "count": 1
+  }
+}

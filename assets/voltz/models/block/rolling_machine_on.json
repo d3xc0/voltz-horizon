@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/rolling_machine_top",
+    "bottom": "voltz:block/rolling_machine_bottom",
+    "side": "voltz:block/rolling_machine_side",
+    "front": "voltz:block/rolling_machine_front_on"
+  }
+}

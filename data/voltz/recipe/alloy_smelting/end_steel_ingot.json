@@ -1,0 +1,9 @@
+{
+  "type": "voltz:alloy_smelting",
+  "ingredient": "voltz:dark_steel_ingot",
+  "secondary": "minecraft:end_stone",
+  "result": {
+    "id": "voltz:end_steel_ingot",
+    "count": 1
+  }
+}

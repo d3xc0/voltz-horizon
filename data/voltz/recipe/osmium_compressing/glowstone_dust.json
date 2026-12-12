@@ -1,0 +1,9 @@
+{
+  "type": "voltz:osmium_compressing",
+  "ingredient": "minecraft:glowstone_dust",
+  "result": {
+    "id": "voltz:refined_glowstone_ingot",
+    "count": 1
+  },
+  "secondary": "voltz:osmium_ingot"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "voltz:enriching",
+  "ingredient": "minecraft:deepslate_copper_ore",
+  "result": {
+    "id": "voltz:copper_dust",
+    "count": 6
+  }
+}

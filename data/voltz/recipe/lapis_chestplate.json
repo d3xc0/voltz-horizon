@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:lapis_lazuli"
+  },
+  "result": {
+    "id": "voltz:lapis_chestplate",
+    "count": 1
+  }
+}

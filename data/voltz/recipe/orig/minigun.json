@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SXC"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "X": "voltz:basic_energy_cube",
+    "C": "voltz:advanced_control_circuit"
+  },
+  "result": {
+    "id": "voltz:minigun",
+    "count": 1
+  }
+}

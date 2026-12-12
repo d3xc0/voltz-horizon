@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:iron_chestplate",
+  "components": {
+    "minecraft:max_damage": 200,
+    "minecraft:repairable": {
+      "items": "voltz:osmium_ingot"
+    }
+  }
+}

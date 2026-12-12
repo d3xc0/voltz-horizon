@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "facing=north,open=false": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=north,open=true": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=east,open=false": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=east,open=true": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=south,open=false": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=south,open=true": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=west,open=false": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=west,open=true": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=up,open=false": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=up,open=true": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=down,open=false": {
+      "model": "voltz:block/me_drive"
+    },
+    "facing=down,open=true": {
+      "model": "voltz:block/me_drive"
+    }
+  }
+}

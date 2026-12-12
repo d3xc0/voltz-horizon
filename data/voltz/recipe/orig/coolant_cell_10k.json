@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PWP",
+    " P "
+  ],
+  "key": {
+    "P": "voltz:iron_plate",
+    "W": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "voltz:coolant_cell_10k",
+    "count": 1
+  }
+}

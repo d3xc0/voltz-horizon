@@ -1,0 +1,8 @@
+{
+  "type": "voltz:smeltery_melting",
+  "ingredient": "voltz:osmium_ore",
+  "result": {
+    "id": "voltz:osmium_ingot",
+    "count": 2
+  }
+}

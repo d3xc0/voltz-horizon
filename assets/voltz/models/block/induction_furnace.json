@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/induction_furnace_top",
+    "bottom": "voltz:block/induction_furnace_bottom",
+    "side": "voltz:block/induction_furnace_side",
+    "front": "voltz:block/induction_furnace_front"
+  }
+}

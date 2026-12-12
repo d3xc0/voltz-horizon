@@ -1,0 +1,8 @@
+{
+  "type": "voltz:sag_milling",
+  "ingredient": "minecraft:blaze_rod",
+  "result": {
+    "id": "minecraft:blaze_powder",
+    "count": 5
+  }
+}

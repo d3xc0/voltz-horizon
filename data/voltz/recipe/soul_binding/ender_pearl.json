@@ -1,0 +1,9 @@
+{
+  "type": "voltz:soul_binding",
+  "ingredient": "minecraft:ender_pearl",
+  "result": {
+    "id": "minecraft:ender_eye",
+    "count": 2
+  },
+  "secondary": "voltz:soularium_ingot"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "voltz:slicing",
+  "ingredient": "minecraft:zombie_head",
+  "result": {
+    "id": "minecraft:creeper_head",
+    "count": 1
+  },
+  "secondary": "minecraft:gunpowder"
+}

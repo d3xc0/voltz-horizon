@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "UUU",
+    "UCU",
+    "UUU"
+  ],
+  "key": {
+    "U": "voltz:uranium_235",
+    "C": "voltz:empty_cell"
+  },
+  "result": {
+    "id": "voltz:fissile_fuel_cell",
+    "count": 1
+  }
+}

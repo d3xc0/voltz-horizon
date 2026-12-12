@@ -1,0 +1,9 @@
+{
+  "type": "voltz:smeltery_melting",
+  "ingredient": "voltz:cobalt_ingot",
+  "result": {
+    "id": "voltz:manyullyn_ingot",
+    "count": 1
+  },
+  "secondary": "voltz:ardite_ingot"
+}

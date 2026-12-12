@@ -1,0 +1,7 @@
+{
+  "type": "voltz:metal_forming",
+  "ingredient": "minecraft:gold_ingot",
+  "result": {
+    "id": "voltz:gold_plate"
+  }
+}

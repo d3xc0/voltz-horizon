@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/metallurgic_infuser_top",
+    "bottom": "voltz:block/metallurgic_infuser_bottom",
+    "side": "voltz:block/metallurgic_infuser_side",
+    "front": "voltz:block/metallurgic_infuser_front_on"
+  }
+}

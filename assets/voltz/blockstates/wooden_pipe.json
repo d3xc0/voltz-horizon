@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "voltz:block/wooden_pipe"
+    },
+    "axis=x": {
+      "model": "voltz:block/wooden_pipe",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "voltz:block/wooden_pipe",
+      "x": 90
+    }
+  }
+}

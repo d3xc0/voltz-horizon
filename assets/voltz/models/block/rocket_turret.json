@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/rocket_turret_top",
+    "bottom": "voltz:block/rocket_turret_bottom",
+    "side": "voltz:block/rocket_turret_side",
+    "front": "voltz:block/rocket_turret_front"
+  }
+}

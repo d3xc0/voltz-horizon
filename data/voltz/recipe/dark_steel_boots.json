@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "voltz:dark_steel_ingot"
+  },
+  "result": {
+    "id": "voltz:dark_steel_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "voltz:coking",
+  "ingredient": "minecraft:oak_log",
+  "result": {
+    "id": "minecraft:charcoal",
+    "count": 1
+  }
+}

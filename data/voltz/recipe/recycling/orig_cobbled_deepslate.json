@@ -1,0 +1,7 @@
+{
+  "type": "voltz:recycling",
+  "ingredient": "minecraft:cobbled_deepslate",
+  "result": {
+    "id": "voltz:scrap"
+  }
+}

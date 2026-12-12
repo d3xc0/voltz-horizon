@@ -1,0 +1,9 @@
+{
+  "type": "voltz:infusing",
+  "ingredient": "voltz:enriched_alloy",
+  "result": {
+    "id": "voltz:reinforced_alloy",
+    "count": 1
+  },
+  "secondary": "voltz:diamond_dust"
+}

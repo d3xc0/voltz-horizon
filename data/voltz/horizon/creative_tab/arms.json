@@ -1,0 +1,14 @@
+{
+  "title": "itemGroup.voltz.arms",
+  "icon": "voltz:assault_rifle",
+  "items": [
+    "voltz:pistol",
+    "voltz:pistol_rounds",
+    "voltz:assault_rifle",
+    "voltz:rifle_rounds",
+    "voltz:minigun",
+    "voltz:minigun_drum",
+    "voltz:rocket_launcher",
+    "voltz:rocket"
+  ]
+}

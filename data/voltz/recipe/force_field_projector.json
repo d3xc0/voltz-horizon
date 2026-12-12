@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SDS",
+    "CXC",
+    "SDS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "D": "minecraft:diamond",
+    "C": "voltz:advanced_control_circuit",
+    "X": "minecraft:beacon"
+  },
+  "result": {
+    "id": "voltz:force_field_projector",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "P"
+  ],
+  "key": {
+    "X": "voltz:ardite_ingot",
+    "P": "voltz:blank_pattern"
+  },
+  "result": {
+    "id": "voltz:ardite_shovel_head",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:diamond_boots",
+  "components": {
+    "minecraft:max_damage": 812,
+    "minecraft:repairable": {
+      "items": "voltz:refined_obsidian_ingot"
+    }
+  }
+}

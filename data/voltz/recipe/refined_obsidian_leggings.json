@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "voltz:refined_obsidian_ingot"
+  },
+  "result": {
+    "id": "voltz:refined_obsidian_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "voltz:empty_fuel_rod",
+    "voltz:uranium_235",
+    "voltz:uranium_238",
+    "voltz:uranium_238"
+  ],
+  "result": {
+    "id": "voltz:uranium_fuel_rod"
+  }
+}

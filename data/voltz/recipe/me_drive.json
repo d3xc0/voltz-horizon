@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IQI",
+    "C C",
+    "IQI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "Q": "minecraft:quartz",
+    "C": "voltz:basic_control_circuit"
+  },
+  "result": {
+    "id": "voltz:me_drive",
+    "count": 1
+  }
+}

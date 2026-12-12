@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "voltz:block/me_cable"
+    },
+    "axis=x": {
+      "model": "voltz:block/me_cable",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "voltz:block/me_cable",
+      "x": 90
+    }
+  }
+}

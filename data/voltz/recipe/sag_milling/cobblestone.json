@@ -1,0 +1,8 @@
+{
+  "type": "voltz:sag_milling",
+  "ingredient": "minecraft:cobblestone",
+  "result": {
+    "id": "minecraft:gravel",
+    "count": 1
+  }
+}

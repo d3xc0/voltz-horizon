@@ -1,0 +1,20 @@
+id = "voltz_core"
+name = "Voltz Core"
+version = "0.4.0"
+description = "Voltz remade for Horizon: power, wires, generators, machines, explosives and missiles. Native mod in the new flat format; carries the content (blocks, items, recipes) in the same file."
+authors = ["Arthur Black"]
+license = "MIT"
+credits = "Remakes and inspirations credited in CREDITS.md: Mekanism, ICBM Classic, Ender IO, Tinkers' Construct, BuildCraft, Applied Energistics 2, Iron Chests and more."
+homepage = "https://github.com/d3xc0/voltz-horizon"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+# The content's blocks, items and recipes live in the `voltz` namespace, as in the registry's
+# content mod `voltz` 0.3.0 (whose ids this keeps). Do not run both at once: two mods may not own
+# one namespace.
+namespaces = ["voltz"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

@@ -1,0 +1,7 @@
+{
+  "type": "voltz:recycling",
+  "ingredient": "minecraft:cobblestone",
+  "result": {
+    "id": "voltz:scrap"
+  }
+}

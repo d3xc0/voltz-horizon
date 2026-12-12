@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "voltz:steel_ingot"
+  },
+  "result": {
+    "id": "voltz:steel_chestplate",
+    "count": 1
+  }
+}

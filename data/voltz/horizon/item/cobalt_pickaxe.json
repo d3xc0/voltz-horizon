@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:diamond_pickaxe",
+  "components": {
+    "minecraft:max_damage": 900,
+    "minecraft:repairable": {
+      "items": "voltz:cobalt_ingot"
+    }
+  }
+}

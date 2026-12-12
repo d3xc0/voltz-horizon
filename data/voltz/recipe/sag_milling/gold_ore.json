@@ -1,0 +1,8 @@
+{
+  "type": "voltz:sag_milling",
+  "ingredient": "minecraft:gold_ore",
+  "result": {
+    "id": "voltz:gold_dust",
+    "count": 2
+  }
+}

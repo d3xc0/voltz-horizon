@@ -1,0 +1,8 @@
+{
+  "type": "voltz:smeltery_melting",
+  "ingredient": "voltz:ardite_ore",
+  "result": {
+    "id": "voltz:ardite_ingot",
+    "count": 2
+  }
+}

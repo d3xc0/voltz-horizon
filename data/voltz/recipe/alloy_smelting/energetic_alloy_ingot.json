@@ -1,0 +1,9 @@
+{
+  "type": "voltz:alloy_smelting",
+  "ingredient": "minecraft:gold_ingot",
+  "secondary": "minecraft:glowstone_dust",
+  "result": {
+    "id": "voltz:energetic_alloy_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GVG",
+    " G "
+  ],
+  "key": {
+    "G": "voltz:gold_plate",
+    "V": "voltz:casing_heat_vent"
+  },
+  "result": {
+    "id": "voltz:high_flow_heat_vent",
+    "count": 1
+  }
+}

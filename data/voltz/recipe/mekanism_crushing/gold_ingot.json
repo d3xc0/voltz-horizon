@@ -1,0 +1,8 @@
+{
+  "type": "voltz:mekanism_crushing",
+  "ingredient": "minecraft:gold_ingot",
+  "result": {
+    "id": "voltz:gold_dust",
+    "count": 1
+  }
+}

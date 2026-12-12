@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XGX"
+  ],
+  "key": {
+    "X": "minecraft:stone",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "voltz:stone_pipe",
+    "count": 8
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "X": "voltz:refined_obsidian_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "voltz:refined_obsidian_pickaxe",
+    "count": 1
+  }
+}

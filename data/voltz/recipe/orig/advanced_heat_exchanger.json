@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LXL",
+    "CPC",
+    "LXL"
+  ],
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "X": "voltz:heat_exchanger",
+    "C": "voltz:basic_control_circuit",
+    "P": "voltz:copper_plate"
+  },
+  "result": {
+    "id": "voltz:advanced_heat_exchanger",
+    "count": 1
+  }
+}

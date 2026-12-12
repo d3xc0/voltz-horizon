@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " CR"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "C": "voltz:basic_control_circuit",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "voltz:assault_rifle",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/chemical_extractor_top",
+    "bottom": "voltz:block/chemical_extractor_bottom",
+    "side": "voltz:block/chemical_extractor_side",
+    "front": "voltz:block/chemical_extractor_front"
+  }
+}

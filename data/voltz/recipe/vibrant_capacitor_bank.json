@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IOI",
+    "OXO",
+    "IOI"
+  ],
+  "key": {
+    "I": "voltz:electrical_steel_ingot",
+    "O": "voltz:octadic_capacitor",
+    "X": "voltz:capacitor_bank"
+  },
+  "result": {
+    "id": "voltz:vibrant_capacitor_bank",
+    "count": 1
+  }
+}

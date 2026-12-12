@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "voltz:steel_dust",
+  "result": {
+    "id": "voltz:steel_ingot"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "voltz:block/missile_launcher_top",
+    "bottom": "voltz:block/missile_launcher_side",
+    "side": "voltz:block/missile_launcher_side"
+  }
+}

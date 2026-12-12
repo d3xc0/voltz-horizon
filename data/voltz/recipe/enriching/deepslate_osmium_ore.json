@@ -1,0 +1,8 @@
+{
+  "type": "voltz:enriching",
+  "ingredient": "voltz:deepslate_osmium_ore",
+  "result": {
+    "id": "voltz:osmium_dust",
+    "count": 2
+  }
+}

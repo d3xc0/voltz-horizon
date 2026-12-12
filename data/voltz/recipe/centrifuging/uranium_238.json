@@ -1,0 +1,9 @@
+{
+  "type": "voltz:centrifuging",
+  "ingredient": "voltz:uranium_238",
+  "result": {
+    "id": "voltz:uranium_235",
+    "count": 1
+  },
+  "secondary": "voltz:uranium_238"
+}

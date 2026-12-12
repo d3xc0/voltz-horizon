@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/slice_and_splice_top",
+    "bottom": "voltz:block/slice_and_splice_bottom",
+    "side": "voltz:block/slice_and_splice_side",
+    "front": "voltz:block/slice_and_splice_front_on"
+  }
+}

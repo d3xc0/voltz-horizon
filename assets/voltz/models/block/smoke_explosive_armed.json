@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "voltz:block/smoke_explosive_top",
+    "bottom": "voltz:block/smoke_explosive_top",
+    "side": "voltz:block/smoke_explosive_armed"
+  }
+}

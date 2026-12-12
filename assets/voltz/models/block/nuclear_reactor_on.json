@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/nuclear_reactor_top",
+    "bottom": "voltz:block/nuclear_reactor_bottom",
+    "side": "voltz:block/nuclear_reactor_side",
+    "front": "voltz:block/nuclear_reactor_front_on"
+  }
+}

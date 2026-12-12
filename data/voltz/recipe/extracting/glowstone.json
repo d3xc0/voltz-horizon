@@ -1,0 +1,8 @@
+{
+  "type": "voltz:extracting",
+  "ingredient": "minecraft:glowstone",
+  "result": {
+    "id": "minecraft:glowstone_dust",
+    "count": 4
+  }
+}

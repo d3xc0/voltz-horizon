@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "QGQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "voltz:me_cable",
+    "count": 8
+  }
+}

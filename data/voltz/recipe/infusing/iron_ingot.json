@@ -1,0 +1,9 @@
+{
+  "type": "voltz:infusing",
+  "ingredient": "minecraft:iron_ingot",
+  "result": {
+    "id": "voltz:enriched_alloy",
+    "count": 1
+  },
+  "secondary": "minecraft:redstone"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "minecraft:gold_ingot",
+  "result": {
+    "id": "voltz:gold_plate"
+  }
+}

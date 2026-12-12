@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "AXA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:redstone_block",
+    "X": "voltz:thermobaric_explosive"
+  },
+  "result": {
+    "id": "voltz:nuclear_explosive",
+    "count": 1
+  }
+}

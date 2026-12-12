@@ -1,0 +1,9 @@
+{
+  "type": "voltz:alloy_smelting",
+  "ingredient": "minecraft:iron_ingot",
+  "secondary": "minecraft:redstone",
+  "result": {
+    "id": "voltz:conductive_iron_ingot",
+    "count": 1
+  }
+}

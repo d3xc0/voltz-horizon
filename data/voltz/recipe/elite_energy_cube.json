@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "AXA",
+    " A "
+  ],
+  "key": {
+    "A": "voltz:reinforced_alloy",
+    "X": "voltz:advanced_energy_cube"
+  },
+  "result": {
+    "id": "voltz:elite_energy_cube",
+    "count": 1
+  }
+}

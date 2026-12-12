@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "OFO",
+    "CXC"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "O": "voltz:osmium_ingot",
+    "F": "minecraft:furnace",
+    "C": "minecraft:copper_ingot",
+    "X": "voltz:coal_generator"
+  },
+  "result": {
+    "id": "voltz:heat_generator",
+    "count": 1
+  }
+}

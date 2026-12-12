@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RPR"
+  ],
+  "key": {
+    "R": "voltz:uranium_fuel_rod",
+    "P": "voltz:iron_plate"
+  },
+  "result": {
+    "id": "voltz:dual_uranium_fuel_rod",
+    "count": 1
+  }
+}

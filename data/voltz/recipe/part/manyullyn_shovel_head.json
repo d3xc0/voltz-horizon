@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "P"
+  ],
+  "key": {
+    "X": "voltz:manyullyn_ingot",
+    "P": "voltz:blank_pattern"
+  },
+  "result": {
+    "id": "voltz:manyullyn_shovel_head",
+    "count": 1
+  }
+}

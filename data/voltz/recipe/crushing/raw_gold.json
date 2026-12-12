@@ -1,0 +1,8 @@
+{
+  "type": "voltz:crushing",
+  "ingredient": "minecraft:raw_gold",
+  "result": {
+    "id": "voltz:gold_dust",
+    "count": 1
+  }
+}

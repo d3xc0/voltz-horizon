@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": "voltz:refined_glowstone_ingot"
+  },
+  "result": {
+    "id": "voltz:refined_glowstone_helmet",
+    "count": 1
+  }
+}

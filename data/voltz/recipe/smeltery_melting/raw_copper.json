@@ -1,0 +1,8 @@
+{
+  "type": "voltz:smeltery_melting",
+  "ingredient": "minecraft:raw_copper",
+  "result": {
+    "id": "minecraft:copper_ingot",
+    "count": 2
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/coke_oven_top",
+    "bottom": "voltz:block/coke_oven_bottom",
+    "side": "voltz:block/coke_oven_side",
+    "front": "voltz:block/coke_oven_front"
+  }
+}

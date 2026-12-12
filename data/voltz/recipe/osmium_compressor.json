@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RCR",
+    "OXO",
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "voltz:basic_control_circuit",
+    "O": "voltz:osmium_ingot",
+    "X": "voltz:compressor"
+  },
+  "result": {
+    "id": "voltz:osmium_compressor",
+    "count": 1
+  }
+}

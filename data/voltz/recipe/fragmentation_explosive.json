@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "AXA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:flint",
+    "X": "voltz:shrapnel_explosive"
+  },
+  "result": {
+    "id": "voltz:fragmentation_explosive",
+    "count": 1
+  }
+}

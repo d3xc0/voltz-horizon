@@ -1,0 +1,15 @@
+{
+  "title": "itemGroup.voltz.appliedenergistics2",
+  "icon": "voltz:me_terminal",
+  "items": [
+    "voltz:me_controller",
+    "voltz:me_drive",
+    "voltz:me_terminal",
+    "voltz:me_import_bus",
+    "voltz:me_cable",
+    "voltz:storage_cell_1k",
+    "voltz:storage_cell_4k",
+    "voltz:storage_cell_16k",
+    "voltz:storage_cell_64k"
+  ]
+}

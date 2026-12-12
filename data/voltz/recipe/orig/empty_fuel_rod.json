@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P",
+    "P",
+    "P"
+  ],
+  "key": {
+    "P": "voltz:iron_plate"
+  },
+  "result": {
+    "id": "voltz:empty_fuel_rod",
+    "count": 1
+  }
+}

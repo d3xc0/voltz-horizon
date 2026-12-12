@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " CT"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "C": "voltz:advanced_control_circuit",
+    "T": "minecraft:tnt"
+  },
+  "result": {
+    "id": "voltz:rocket_launcher",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FFF",
+    "ICI",
+    "IPI"
+  ],
+  "key": {
+    "F": "minecraft:flint",
+    "I": "minecraft:iron_ingot",
+    "C": "voltz:machine_chassis",
+    "P": "minecraft:piston"
+  },
+  "result": {
+    "id": "voltz:sag_mill",
+    "count": 1
+  }
+}

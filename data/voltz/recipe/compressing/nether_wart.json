@@ -1,0 +1,8 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "minecraft:nether_wart",
+  "result": {
+    "id": "minecraft:nether_wart_block",
+    "count": 1
+  }
+}

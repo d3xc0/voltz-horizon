@@ -1,0 +1,9 @@
+{
+  "type": "voltz:infusing",
+  "ingredient": "voltz:obsidian_dust",
+  "result": {
+    "id": "voltz:refined_obsidian_dust",
+    "count": 1
+  },
+  "secondary": "voltz:diamond_dust"
+}

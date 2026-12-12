@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "XCX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:obsidian",
+    "C": "voltz:diamond_chest"
+  },
+  "result": {
+    "id": "voltz:obsidian_chest",
+    "count": 1
+  }
+}

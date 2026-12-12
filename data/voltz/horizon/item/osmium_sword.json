@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:iron_sword",
+  "components": {
+    "minecraft:max_damage": 500,
+    "minecraft:repairable": {
+      "items": "voltz:osmium_ingot"
+    }
+  }
+}

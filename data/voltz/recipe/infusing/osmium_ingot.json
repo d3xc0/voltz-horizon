@@ -1,0 +1,9 @@
+{
+  "type": "voltz:infusing",
+  "ingredient": "voltz:osmium_ingot",
+  "result": {
+    "id": "voltz:basic_control_circuit",
+    "count": 1
+  },
+  "secondary": "minecraft:redstone"
+}

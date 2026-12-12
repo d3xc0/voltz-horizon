@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "P": "voltz:reactor_plating"
+  },
+  "result": {
+    "id": "voltz:containment_plating",
+    "count": 1
+  }
+}

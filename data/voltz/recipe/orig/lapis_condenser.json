@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RLR",
+    "LCL",
+    "RXR"
+  ],
+  "key": {
+    "R": "minecraft:redstone_block",
+    "L": "minecraft:lapis_block",
+    "C": "voltz:redstone_condenser",
+    "X": "voltz:casing_heat_exchanger"
+  },
+  "result": {
+    "id": "voltz:lapis_condenser",
+    "count": 1
+  }
+}

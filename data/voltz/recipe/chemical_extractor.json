@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "BXB",
+    "SCS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "C": "voltz:advanced_control_circuit",
+    "B": "minecraft:bucket",
+    "X": "voltz:enrichment_chamber"
+  },
+  "result": {
+    "id": "voltz:chemical_extractor",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "voltz:osmium_ore",
+  "result": {
+    "id": "voltz:osmium_ingot"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

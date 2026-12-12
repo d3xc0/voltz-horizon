@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/quarry_top",
+    "bottom": "voltz:block/quarry_bottom",
+    "side": "voltz:block/quarry_side",
+    "front": "voltz:block/quarry_front_on"
+  }
+}

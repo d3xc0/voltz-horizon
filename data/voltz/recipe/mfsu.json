@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DMD",
+    "MIM",
+    "DMD"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "M": "voltz:mfe",
+    "I": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "voltz:mfsu",
+    "count": 1
+  }
+}

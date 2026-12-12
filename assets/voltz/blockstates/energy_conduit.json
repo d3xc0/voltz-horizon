@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "voltz:block/energy_conduit"
+    },
+    "axis=x": {
+      "model": "voltz:block/energy_conduit",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "voltz:block/energy_conduit",
+      "x": 90
+    }
+  }
+}

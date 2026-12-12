@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "IXI",
+    "SCS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "C": "voltz:advanced_control_circuit",
+    "I": "voltz:reinforced_alloy",
+    "X": "voltz:mekanism_crusher"
+  },
+  "result": {
+    "id": "voltz:centrifuge",
+    "count": 1
+  }
+}

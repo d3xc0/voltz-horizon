@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "voltz:item/double_layer_capacitor"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "voltz:smeltery_melting",
+  "ingredient": "minecraft:gold_ore",
+  "result": {
+    "id": "minecraft:gold_ingot",
+    "count": 2
+  }
+}

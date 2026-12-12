@@ -1,0 +1,9 @@
+{
+  "type": "voltz:infusing",
+  "ingredient": "voltz:elite_control_circuit",
+  "result": {
+    "id": "voltz:ultimate_control_circuit",
+    "count": 1
+  },
+  "secondary": "voltz:atomic_alloy"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "PCP",
+    "CPC"
+  ],
+  "key": {
+    "C": "minecraft:coal",
+    "P": "voltz:copper_plate"
+  },
+  "result": {
+    "id": "voltz:neutron_reflector",
+    "count": 1
+  }
+}

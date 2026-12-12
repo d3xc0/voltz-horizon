@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "voltz:block/stone_pipe"
+    },
+    "axis=x": {
+      "model": "voltz:block/stone_pipe",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "voltz:block/stone_pipe",
+      "x": 90
+    }
+  }
+}

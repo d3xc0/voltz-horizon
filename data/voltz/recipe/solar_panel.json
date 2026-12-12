@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "CDC",
+    "IXI"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "C": "minecraft:copper_ingot",
+    "D": "minecraft:daylight_detector",
+    "I": "minecraft:iron_ingot",
+    "X": "voltz:coal_generator"
+  },
+  "result": {
+    "id": "voltz:solar_panel",
+    "count": 1
+  }
+}

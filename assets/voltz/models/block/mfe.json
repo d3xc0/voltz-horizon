@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/mfe_top",
+    "bottom": "voltz:block/mfe_bottom",
+    "side": "voltz:block/mfe_side",
+    "front": "voltz:block/mfe_front"
+  }
+}

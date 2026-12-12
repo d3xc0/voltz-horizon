@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IDI",
+    "DXD",
+    "IDI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "D": "voltz:double_layer_capacitor",
+    "X": "voltz:basic_capacitor_bank"
+  },
+  "result": {
+    "id": "voltz:capacitor_bank",
+    "count": 1
+  }
+}

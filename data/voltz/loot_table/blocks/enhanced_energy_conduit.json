@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "voltz:enhanced_energy_conduit"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "voltz:blocks/enhanced_energy_conduit"
+}

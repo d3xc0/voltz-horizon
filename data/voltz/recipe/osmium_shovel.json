@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "S",
+    "S"
+  ],
+  "key": {
+    "X": "voltz:osmium_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "voltz:osmium_shovel",
+    "count": 1
+  }
+}

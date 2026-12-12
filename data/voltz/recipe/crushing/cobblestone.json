@@ -1,0 +1,8 @@
+{
+  "type": "voltz:crushing",
+  "ingredient": "minecraft:cobblestone",
+  "result": {
+    "id": "minecraft:gravel",
+    "count": 1
+  }
+}

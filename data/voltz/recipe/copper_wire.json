@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "CCC",
+    "WWW"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "voltz:copper_wire",
+    "count": 6
+  }
+}

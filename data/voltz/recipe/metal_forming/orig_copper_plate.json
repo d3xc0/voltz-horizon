@@ -1,0 +1,7 @@
+{
+  "type": "voltz:metal_forming",
+  "ingredient": "minecraft:copper_ingot",
+  "result": {
+    "id": "voltz:copper_plate"
+  }
+}

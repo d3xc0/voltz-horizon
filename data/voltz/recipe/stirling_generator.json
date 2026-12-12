@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BFB",
+    "IPI"
+  ],
+  "key": {
+    "B": "minecraft:stone_bricks",
+    "F": "minecraft:furnace",
+    "I": "minecraft:iron_ingot",
+    "P": "minecraft:piston"
+  },
+  "result": {
+    "id": "voltz:stirling_generator",
+    "count": 1
+  }
+}

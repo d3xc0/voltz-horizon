@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SXS",
+    "SSS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "X": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "voltz:wall_module",
+    "count": 1
+  }
+}

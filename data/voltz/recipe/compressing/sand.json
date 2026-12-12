@@ -1,0 +1,8 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "minecraft:sand",
+  "result": {
+    "id": "minecraft:sandstone",
+    "count": 1
+  }
+}

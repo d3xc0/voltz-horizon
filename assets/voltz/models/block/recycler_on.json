@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/recycler_top",
+    "bottom": "voltz:block/recycler_bottom",
+    "side": "voltz:block/recycler_side",
+    "front": "voltz:block/recycler_front_on"
+  }
+}

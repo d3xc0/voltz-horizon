@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IQI",
+    "QCQ",
+    "IQI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "Q": "minecraft:quartz_block",
+    "C": "voltz:advanced_control_circuit"
+  },
+  "result": {
+    "id": "voltz:me_controller",
+    "count": 1
+  }
+}

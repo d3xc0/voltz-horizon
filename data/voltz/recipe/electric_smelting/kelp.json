@@ -1,0 +1,7 @@
+{
+  "type": "voltz:electric_smelting",
+  "ingredient": "minecraft:kelp",
+  "result": {
+    "id": "minecraft:dried_kelp"
+  }
+}

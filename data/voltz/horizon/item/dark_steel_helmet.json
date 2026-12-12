@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:diamond_helmet",
+  "components": {
+    "minecraft:max_damage": 550,
+    "minecraft:repairable": {
+      "items": "voltz:dark_steel_ingot"
+    }
+  }
+}

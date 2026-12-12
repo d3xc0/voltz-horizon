@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "ICI",
+    "IBI"
+  ],
+  "key": {
+    "X": "minecraft:crossbow",
+    "I": "minecraft:iron_ingot",
+    "C": "voltz:basic_control_circuit",
+    "B": "voltz:battery_box"
+  },
+  "result": {
+    "id": "voltz:machine_gun_turret",
+    "count": 1
+  }
+}

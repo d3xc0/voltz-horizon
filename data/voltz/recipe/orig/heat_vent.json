@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PBP",
+    "B B",
+    "PBP"
+  ],
+  "key": {
+    "P": "voltz:iron_plate",
+    "B": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "voltz:heat_vent",
+    "count": 1
+  }
+}

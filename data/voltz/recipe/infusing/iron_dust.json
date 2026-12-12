@@ -1,0 +1,9 @@
+{
+  "type": "voltz:infusing",
+  "ingredient": "voltz:iron_dust",
+  "result": {
+    "id": "voltz:steel_dust",
+    "count": 1
+  },
+  "secondary": "minecraft:coal"
+}

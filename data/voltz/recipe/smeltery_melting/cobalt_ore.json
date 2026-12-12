@@ -1,0 +1,8 @@
+{
+  "type": "voltz:smeltery_melting",
+  "ingredient": "voltz:cobalt_ore",
+  "result": {
+    "id": "voltz:cobalt_ingot",
+    "count": 2
+  }
+}

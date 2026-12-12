@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TRT"
+  ],
+  "key": {
+    "T": "minecraft:tnt",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "voltz:condensed_explosive",
+    "count": 1
+  }
+}

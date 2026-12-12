@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/enrichment_chamber_top",
+    "bottom": "voltz:block/enrichment_chamber_bottom",
+    "side": "voltz:block/enrichment_chamber_side",
+    "front": "voltz:block/enrichment_chamber_front"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IRI",
+    "CBC",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone_block",
+    "C": "voltz:basic_capacitor",
+    "B": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "voltz:basic_capacitor_bank",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/centrifuge_top",
+    "bottom": "voltz:block/centrifuge_bottom",
+    "side": "voltz:block/centrifuge_side",
+    "front": "voltz:block/centrifuge_front_on"
+  }
+}

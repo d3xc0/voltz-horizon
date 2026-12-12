@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RVR",
+    "RXR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "V": "voltz:heat_vent",
+    "X": "voltz:heat_exchanger"
+  },
+  "result": {
+    "id": "voltz:redstone_condenser",
+    "count": 1
+  }
+}

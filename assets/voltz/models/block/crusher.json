@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/crusher_top",
+    "bottom": "voltz:block/crusher_bottom",
+    "side": "voltz:block/crusher_side",
+    "front": "voltz:block/crusher_front"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/coal_generator_top",
+    "bottom": "voltz:block/coal_generator_bottom",
+    "side": "voltz:block/coal_generator_side",
+    "front": "voltz:block/coal_generator_front_on"
+  }
+}

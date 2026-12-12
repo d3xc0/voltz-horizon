@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "AXA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:iron_block",
+    "X": "voltz:condensed_explosive"
+  },
+  "result": {
+    "id": "voltz:anvil_explosive",
+    "count": 1
+  }
+}

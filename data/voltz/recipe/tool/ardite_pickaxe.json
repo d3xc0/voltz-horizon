@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "voltz:ardite_pickaxe_head",
+    "voltz:binding",
+    "voltz:tool_rod"
+  ],
+  "result": {
+    "id": "voltz:ardite_pickaxe"
+  }
+}

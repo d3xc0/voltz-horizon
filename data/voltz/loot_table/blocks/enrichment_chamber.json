@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "voltz:enrichment_chamber"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "voltz:blocks/enrichment_chamber"
+}

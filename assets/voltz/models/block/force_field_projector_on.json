@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/force_field_projector_top",
+    "bottom": "voltz:block/force_field_projector_bottom",
+    "side": "voltz:block/force_field_projector_side",
+    "front": "voltz:block/force_field_projector_front_on"
+  }
+}

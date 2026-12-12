@@ -1,0 +1,9 @@
+{
+  "type": "voltz:alloy_smelting",
+  "ingredient": "minecraft:gold_ingot",
+  "secondary": "minecraft:soul_sand",
+  "result": {
+    "id": "voltz:soularium_ingot",
+    "count": 1
+  }
+}

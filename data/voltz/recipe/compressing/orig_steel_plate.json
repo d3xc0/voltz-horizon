@@ -1,0 +1,7 @@
+{
+  "type": "voltz:compressing",
+  "ingredient": "voltz:steel_ingot",
+  "result": {
+    "id": "voltz:steel_plate"
+  }
+}

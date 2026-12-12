@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/osmium_compressor_top",
+    "bottom": "voltz:block/osmium_compressor_bottom",
+    "side": "voltz:block/osmium_compressor_side",
+    "front": "voltz:block/osmium_compressor_front_on"
+  }
+}

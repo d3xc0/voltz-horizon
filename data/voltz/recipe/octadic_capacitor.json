@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " V ",
+    "CGC",
+    " V "
+  ],
+  "key": {
+    "V": "voltz:vibrant_alloy_ingot",
+    "C": "voltz:double_layer_capacitor",
+    "G": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "voltz:octadic_capacitor",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "voltz:alloy_smelting",
+  "ingredient": "minecraft:redstone",
+  "secondary": "minecraft:sand",
+  "result": {
+    "id": "voltz:redstone_alloy_ingot",
+    "count": 1
+  }
+}

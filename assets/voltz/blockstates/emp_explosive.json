@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "voltz:block/emp_explosive"
+    },
+    "facing=north,lit=true": {
+      "model": "voltz:block/emp_explosive_armed"
+    },
+    "facing=east,lit=false": {
+      "model": "voltz:block/emp_explosive"
+    },
+    "facing=east,lit=true": {
+      "model": "voltz:block/emp_explosive_armed"
+    },
+    "facing=south,lit=false": {
+      "model": "voltz:block/emp_explosive"
+    },
+    "facing=south,lit=true": {
+      "model": "voltz:block/emp_explosive_armed"
+    },
+    "facing=west,lit=false": {
+      "model": "voltz:block/emp_explosive"
+    },
+    "facing=west,lit=true": {
+      "model": "voltz:block/emp_explosive_armed"
+    }
+  }
+}

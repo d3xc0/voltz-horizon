@@ -1,0 +1,11 @@
+{
+  "title": "itemGroup.voltz.buildcraft",
+  "icon": "voltz:quarry",
+  "items": [
+    "voltz:quarry",
+    "voltz:wooden_pipe",
+    "voltz:cobblestone_pipe",
+    "voltz:stone_pipe",
+    "voltz:gold_pipe"
+  ]
+}

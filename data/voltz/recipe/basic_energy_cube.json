@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ROR",
+    "IBI",
+    "ROR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "O": "voltz:osmium_ingot",
+    "I": "minecraft:iron_ingot",
+    "B": "voltz:battery_box"
+  },
+  "result": {
+    "id": "voltz:basic_energy_cube",
+    "count": 1
+  }
+}

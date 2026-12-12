@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "III",
+    "CCC"
+  ],
+  "key": {
+    "C": "minecraft:clay_ball",
+    "I": "voltz:vibrant_alloy_ingot"
+  },
+  "result": {
+    "id": "voltz:ender_energy_conduit",
+    "count": 8
+  }
+}

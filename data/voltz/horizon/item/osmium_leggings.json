@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:iron_leggings",
+  "components": {
+    "minecraft:max_damage": 187,
+    "minecraft:repairable": {
+      "items": "voltz:osmium_ingot"
+    }
+  }
+}

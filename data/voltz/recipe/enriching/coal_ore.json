@@ -1,0 +1,8 @@
+{
+  "type": "voltz:enriching",
+  "ingredient": "minecraft:coal_ore",
+  "result": {
+    "id": "minecraft:coal",
+    "count": 2
+  }
+}

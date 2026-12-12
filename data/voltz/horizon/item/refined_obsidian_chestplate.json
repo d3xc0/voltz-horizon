@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:diamond_chestplate",
+  "components": {
+    "minecraft:max_damage": 1000,
+    "minecraft:repairable": {
+      "items": "voltz:refined_obsidian_ingot"
+    }
+  }
+}

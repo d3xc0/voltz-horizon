@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/smeltery_top",
+    "bottom": "voltz:block/smeltery_bottom",
+    "side": "voltz:block/smeltery_side",
+    "front": "voltz:block/smeltery_front"
+  }
+}

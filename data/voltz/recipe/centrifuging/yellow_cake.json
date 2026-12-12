@@ -1,0 +1,8 @@
+{
+  "type": "voltz:centrifuging",
+  "ingredient": "voltz:yellow_cake",
+  "result": {
+    "id": "voltz:uranium_238",
+    "count": 1
+  }
+}

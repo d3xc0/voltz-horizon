@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BVB",
+    "BDB",
+    "BVB"
+  ],
+  "key": {
+    "B": "minecraft:iron_bars",
+    "V": "voltz:heat_vent",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "voltz:advanced_heat_vent",
+    "count": 1
+  }
+}

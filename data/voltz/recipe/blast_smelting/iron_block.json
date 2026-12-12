@@ -1,0 +1,9 @@
+{
+  "type": "voltz:blast_smelting",
+  "ingredient": "minecraft:iron_block",
+  "result": {
+    "id": "voltz:steel_ingot",
+    "count": 9
+  },
+  "secondary": "minecraft:coal_block"
+}

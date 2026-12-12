@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/machine_gun_turret_top",
+    "bottom": "voltz:block/machine_gun_turret_bottom",
+    "side": "voltz:block/machine_gun_turret_side",
+    "front": "voltz:block/machine_gun_turret_front_on"
+  }
+}

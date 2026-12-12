@@ -1,0 +1,8 @@
+{
+  "type": "voltz:coking",
+  "ingredient": "minecraft:coal",
+  "result": {
+    "id": "voltz:coal_coke",
+    "count": 1
+  }
+}

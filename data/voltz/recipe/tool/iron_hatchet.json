@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "voltz:iron_axe_head",
+    "voltz:binding",
+    "voltz:tool_rod"
+  ],
+  "result": {
+    "id": "voltz:iron_hatchet"
+  }
+}

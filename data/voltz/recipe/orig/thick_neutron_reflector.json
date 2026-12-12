@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PRP",
+    " P "
+  ],
+  "key": {
+    "P": "voltz:copper_plate",
+    "R": "voltz:neutron_reflector"
+  },
+  "result": {
+    "id": "voltz:thick_neutron_reflector",
+    "count": 1
+  }
+}

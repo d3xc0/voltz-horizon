@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SES",
+    "ZXZ",
+    "SES"
+  ],
+  "key": {
+    "S": "voltz:soularium_ingot",
+    "E": "minecraft:ender_eye",
+    "Z": "minecraft:zombie_head",
+    "X": "voltz:machine_chassis"
+  },
+  "result": {
+    "id": "voltz:soul_binder",
+    "count": 1
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "template": "minecraft:iron_chain",
+  "properties": {
+    "hardness": 0.5,
+    "sounds": "minecraft:white_wool",
+    "requires_tool": false
+  },
+  "shapes": {
+    "property": "axis",
+    "values": {
+      "x": [
+        [
+          0,
+          0.375,
+          0.375,
+          1,
+          0.625,
+          0.625
+        ]
+      ],
+      "y": [
+        [
+          0.375,
+          0,
+          0.375,
+          0.625,
+          1,
+          0.625
+        ]
+      ],
+      "z": [
+        [
+          0.375,
+          0.375,
+          0,
+          0.625,
+          0.625,
+          1
+        ]
+      ]
+    }
+  },
+  "item": true
+}

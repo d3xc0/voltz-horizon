@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:iron_sword",
+  "components": {
+    "minecraft:max_damage": 350,
+    "minecraft:repairable": {
+      "items": "minecraft:iron_ingot"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "voltz:block/electric_furnace_top",
+    "bottom": "voltz:block/electric_furnace_bottom",
+    "side": "voltz:block/electric_furnace_side",
+    "front": "voltz:block/electric_furnace_front"
+  }
+}

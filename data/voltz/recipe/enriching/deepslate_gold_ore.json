@@ -1,0 +1,8 @@
+{
+  "type": "voltz:enriching",
+  "ingredient": "minecraft:deepslate_gold_ore",
+  "result": {
+    "id": "voltz:gold_dust",
+    "count": 2
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "GUG",
+    "SCS"
+  ],
+  "key": {
+    "S": "voltz:steel_ingot",
+    "G": "minecraft:glass",
+    "U": "voltz:uranium_235",
+    "C": "voltz:elite_control_circuit"
+  },
+  "result": {
+    "id": "voltz:fission_reactor",
+    "count": 1
+  }
+}

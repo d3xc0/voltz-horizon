@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GXG",
+    " G "
+  ],
+  "key": {
+    "G": "voltz:gold_plate",
+    "X": "voltz:heat_exchanger"
+  },
+  "result": {
+    "id": "voltz:spreading_heat_exchanger",
+    "count": 1
+  }
+}
